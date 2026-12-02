@@ -528,8 +528,13 @@ main {
 }
 
 .about {
-  padding: 0;
-  margin-bottom: 12px;
+  padding: 0 0 40px;
+  margin-bottom: 28px;
+  border-bottom: 1px solid var(--line);
+}
+
+.page-content > .about + section {
+  padding-top: 10px;
 }
 
 main.is-intro {
@@ -625,10 +630,10 @@ main.is-intro-collapsing {
 }
 
 .about-copy {
-  padding: 14px 16px;
-  border: 1px solid var(--line);
-  border-radius: 4px;
-  background: color-mix(in srgb, var(--bg) 92%, var(--nav-hover));
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  background: none;
 }
 
 .about-copy p + p {
