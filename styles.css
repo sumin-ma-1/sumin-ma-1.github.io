@@ -10,6 +10,7 @@
   --card: #fff;
   --serif: Calibri, Carlito, Pretendard, "Segoe UI", sans-serif;
   --display: Calibri, Carlito, Pretendard, "Segoe UI", sans-serif;
+  --section: "Libre Baskerville", "Palatino Linotype", Palatino, "Times New Roman", serif;
   --max: 1040px;
 }
 
@@ -528,13 +529,9 @@ main {
 }
 
 .about {
-  padding: 0 0 40px;
-  margin-bottom: 28px;
-  border-bottom: 1px solid var(--line);
-}
-
-.page-content > .about + section {
-  padding-top: 10px;
+  padding: 0;
+  margin-bottom: 12px;
+  border-bottom: none;
 }
 
 main.is-intro {
@@ -648,8 +645,13 @@ main.is-intro-collapsing {
   margin-top: 12px;
 }
 
-.icons img[src="assets/icons/cv.png"] {
-  transform: scale(2.7);
+.icons a[href*="drive.google.com"] .social-icon,
+.icons img[src="assets/icons/cv.png"],
+.icons img[src="assets/icons/cv.svg"] {
+  width: 15px;
+  height: 15px;
+  max-width: 15px;
+  max-height: 15px;
 }
 
 .icons a {
@@ -917,15 +919,19 @@ html[data-theme="dark"] .icons a:hover .social-icon {
 
 h2 {
   position: relative;
-  font-family: var(--display);
-  font-size: 24px;
-  font-weight: 600;
+  font-family: var(--section);
+  font-size: 23px;
+  font-weight: 700;
+  letter-spacing: 0.045em;
+  font-variant: small-caps;
+  font-variant-caps: small-caps;
   padding: 12px 0 0;
   margin: 8px 0 6px;
   border-top: none;
   display: flex;
   align-items: center;
   gap: 8px;
+  color: var(--ink);
   transition: color 0.18s ease;
 }
 
@@ -934,14 +940,12 @@ h2 {
 }
 
 .page-content h2 {
-  width: fit-content;
+  width: 100%;
   max-width: 100%;
-  padding-bottom: 0;
-  margin-bottom: 10px;
-  background-image: linear-gradient(color-mix(in srgb, currentColor 22%, transparent), color-mix(in srgb, currentColor 22%, transparent));
-  background-repeat: no-repeat;
-  background-position: left bottom 0.34em;
-  background-size: 100% 0.48em;
+  padding-bottom: 5px;
+  margin-bottom: 12px;
+  border-bottom: 1px solid var(--line);
+  background-image: none;
 }
 
 .page-content > section > h2:first-child {
